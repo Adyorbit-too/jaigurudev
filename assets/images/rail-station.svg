@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="stSky" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="60%" stop-color="#132240"/>
+      <stop offset="100%" stop-color="#1D63ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#stSky)"/>
+  <path d="M80 120 Q600 10 1120 120 L1180 560 L20 560 Z" fill="#1E293B" fill-opacity="0.55" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M180 140 L600 50 L1020 140 M320 110 L320 560 M600 50 L600 560 M880 110 L880 560" stroke="#93C5FD" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="0" y="540" width="1200" height="180" fill="#0B1220"/>
+  <rect x="140" y="360" width="380" height="180" rx="22" fill="#E2E8F0"/>
+  <rect x="160" y="388" width="150" height="80" rx="10" fill="#0F172A"/>
+  <rect x="330" y="388" width="160" height="80" rx="10" fill="#0F172A"/>
+  <rect x="140" y="488" width="380" height="16" fill="#1D63ED"/>
+  <rect x="680" y="360" width="380" height="180" rx="22" fill="#E2E8F0"/>
+  <rect x="700" y="388" width="160" height="80" rx="10" fill="#0F172A"/>
+  <rect x="880" y="388" width="150" height="80" rx="10" fill="#0F172A"/>
+  <rect x="680" y="488" width="380" height="16" fill="#1D63ED"/>
+</svg>

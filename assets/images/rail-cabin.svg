@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="windowView" x1="0" y1="120" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="65%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#wall)"/>
+  <rect x="90" y="110" width="440" height="270" rx="28" fill="url(#windowView)" stroke="#1E293B" stroke-width="14"/>
+  <rect x="610" y="110" width="440" height="270" rx="28" fill="url(#windowView)" stroke="#1E293B" stroke-width="14"/>
+  <path d="M97 318 Q240 250 380 310 Q460 280 523 325 L523 373 L97 373 Z" fill="#1D63ED" fill-opacity="0.22"/>
+  <path d="M617 318 Q760 250 900 310 Q980 280 1043 325 L1043 373 L617 373 Z" fill="#1D63ED" fill-opacity="0.22"/>
+  <rect x="130" y="390" width="180" height="240" rx="24" fill="#0F172A"/>
+  <rect x="330" y="420" width="170" height="210" rx="24" fill="#1D63ED"/>
+  <rect x="650" y="390" width="180" height="240" rx="24" fill="#0F172A"/>
+  <rect x="850" y="420" width="170" height="210" rx="24" fill="#1D63ED"/>
+  <rect x="525" y="460" width="110" height="20" rx="8" fill="#94A3B8"/>
+</svg>

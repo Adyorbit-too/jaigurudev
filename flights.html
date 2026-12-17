@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html class="h-full antialiased" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <title>Airline Ticket Booking Desk | DONSON MARKETING TECHNOLOGY GROUP LIMITED — youreservation.online</title>
+  <meta name="description" content="Independent third-party airline ticket booking and flight support on https://youreservation.online/, operated by DONSON MARKETING TECHNOLOGY GROUP LIMITED. Transparent airfares, disclosed agency service fees, and 24/7 phone support at +1 (844) 305-8101." />
+  <link rel="canonical" href="https://youreservation.online/flights.html" />
+  <meta name="theme-color" content="#080c14" />
+  <link rel="icon" type="image/jpeg" href="assets/images/youreservation-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { scroll-behavior: smooth; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; overflow-x: clip; max-width: 100%; }
+    .rounded-4xl { border-radius: 2rem; }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    @keyframes ctaImagePulse { 0%, 100% { transform: scale(1) rotate(0deg); } 25% { transform: scale(1.06) rotate(-8deg); } 50% { transform: scale(1) rotate(0deg); } 75% { transform: scale(1.06) rotate(8deg); } }
+    .cta-image-pulse { animation: ctaImagePulse 2s ease-in-out infinite; transform-origin: center; }
+    @keyframes ctaDotPulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.3); } }
+    .cta-dot-pulse { animation: ctaDotPulse 1.4s ease-in-out infinite; }
+    @keyframes planeDrift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+    .plane-drift { animation: planeDrift 3s ease-in-out infinite; }
+    @keyframes heroFadeUp { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0); } }
+    .hero-fade-2 { animation: heroFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+    .hero-fade-3 { animation: heroFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.30s both; }
+    @keyframes serviceIn { 0% { opacity: 0; transform: translateY(14px); } 100% { opacity: 1; transform: translateY(0); } }
+    .service-item { animation: serviceIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .service-item:nth-child(1) { animation-delay: 0.15s; }
+    .service-item:nth-child(2) { animation-delay: 0.25s; }
+    .service-item:nth-child(3) { animation-delay: 0.35s; }
+    .service-item:nth-child(4) { animation-delay: 0.45s; }
+    @keyframes ctaRingRing { 0%, 100% { transform: rotate(0deg); } 10% { transform: rotate(-20deg); } 20% { transform: rotate(16deg); } 30% { transform: rotate(-12deg); } 40% { transform: rotate(10deg); } 50% { transform: rotate(-7deg); } 60% { transform: rotate(5deg); } }
+    .cta-ring, .hero-phone, .header-phone-wiggle { animation: ctaRingRing 1.5s ease-in-out infinite; transform-origin: center; }
+    @keyframes heroRingRipple { 0% { transform: scale(1); opacity: 0.9; } 70% { opacity: 0.15; } 100% { transform: scale(1.6); opacity: 0; } }
+    .hero-ring { animation: heroRingRipple 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite; border: 2.5px solid #ffffff; border-radius: 9999px; }
+    .hero-ring-2 { animation-delay: 0.6s; }
+    .faq-chevron { transition: transform 0.3s ease; }
+    .faq-chevron.open { transform: rotate(180deg); }
+    .policy-content h2 { font-size: 1.2rem; font-weight: 900; color: #1d63ed; margin: 1.4rem 0 0.6rem; }
+    .policy-content h3 { font-size: 1rem; font-weight: 800; color: #080c14; margin: 1rem 0 0.4rem; }
+    .policy-content p { margin-bottom: 0.75rem; }
+    .policy-content ul { padding-left: 1.25rem; margin-bottom: 0.9rem; list-style: disc; }
+    .policy-content table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.82rem; }
+    .policy-content th, .policy-content td { border: 1px solid #CBD5E1; padding: 0.55rem 0.7rem; text-align: left; }
+    .policy-content th { background: #F1F5F9; font-weight: 800; }
+    .callout-box { background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 4px solid #1d63ed; border-radius: 0.75rem; padding: 1rem 1.2rem; margin-bottom: 1.25rem; }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-fade-2, .hero-fade-3, .service-item, .cta-ring, .hero-phone, .header-phone-wiggle, .hero-ring, .cta-image-pulse, .cta-dot-pulse, .plane-drift { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-full bg-white text-[#080c14] flex flex-col pb-20 min-[550px]:pb-0">
+
+  <!-- DESKTOP HEADER (>= 550px) -->
+  <div class="hidden min-[550px]:block">
+    <header class="fixed top-0 left-0 w-full z-50">
+      <div class="w-full bg-white shadow-sm border-b border-slate-200">
+        <div class="relative flex items-center justify-between px-4 sm:px-6 md:px-8 lg:px-12 py-2.5 max-w-[1440px] mx-auto">
+          <a aria-label="youreservation.online Home" class="flex items-center group cursor-pointer flex-shrink-0 z-10" href="index.html">
+            <img alt="Youreservation — DONSON MARKETING TECHNOLOGY GROUP LIMITED" class="object-contain transition-transform duration-300 group-hover:scale-105 w-auto" src="assets/images/youreservation-logo.jpg" style="height:44px;width:auto" />
+          </a>
+
+
+
+          <div class="flex items-center flex-shrink-0 z-10">
+            <a aria-label="Call +1 (844) 305-8101" class="group relative flex items-center gap-3 rounded-xl px-3.5 py-1.5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md" href="tel:+18443058101" style="border:1.5px solid #CBD5E1;background:#FFFFFF">
+              <span class="relative flex items-center justify-center flex-shrink-0 w-9 h-9 rounded-full" style="background:#1d63ed">
+                <svg class="cta-image-pulse w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span class="cta-dot-pulse absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-green-400 border-2 border-white"></span>
+              </span>
+              <span class="relative flex flex-col leading-none text-left">
+                <span class="tracking-tight text-[16px] lg:text-[17px]" style="color:#1d63ed;font-weight:900">+1 (844) 305-8101</span>
+                <span class="mt-1 tracking-wide text-[11px]" style="color:#080c14;font-weight:700">Independent Flight Desk</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- MOBILE HEADER (< 550px) -->
+  <div class="block min-[550px]:hidden">
+    <header class="fixed top-0 left-0 w-full z-[200] bg-white border-b border-slate-200 shadow-sm">
+      <div class="flex items-center justify-between gap-2 px-3.5 py-2 max-w-7xl mx-auto w-full">
+        <a aria-label="youreservation.online Home" class="flex items-center cursor-pointer flex-shrink-0" href="index.html">
+          <img alt="Youreservation — DONSON MARKETING TECHNOLOGY GROUP LIMITED" class="object-contain" src="assets/images/youreservation-logo.jpg" style="height:34px;width:auto" />
+        </a>
+        <a aria-label="Call +1 (844) 305-8101" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-white active:scale-[0.97] transition-transform flex-shrink-0" href="tel:+18443058101" style="background:#1d63ed">
+          <svg aria-hidden="true" class="header-phone-wiggle flex-shrink-0" height="17" viewBox="0 0 24 24" width="17" fill="none" stroke="#ffffff" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span class="flex flex-col leading-none text-left">
+            <span class="text-[13px] font-black tracking-tight text-white">+1 (844) 305-8101</span>
+            <span class="text-[9.5px] font-bold text-blue-100 mt-0.5">Independent Travel Desk</span>
+          </span>
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- DESKTOP HERO (>= 550px) -->
+    <div class="hidden min-[550px]:block">
+      <section class="relative w-full overflow-hidden bg-white" id="hero">
+        <div class="absolute inset-0 z-0">
+          <img alt="Commercial Jet Above Clouds" class="object-cover object-center w-full h-full" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" style="opacity:0.20;filter:contrast(1.05)" />
+          <div aria-hidden="true" class="absolute inset-0" style="background:linear-gradient(95deg, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.90) 48%, rgba(255,255,255,0.28) 100%)"></div>
+          <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-32 pointer-events-none" style="background:linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%)"></div>
+        </div>
+
+        <div class="relative z-10 max-w-[1440px] mx-auto w-full">
+          <div class="grid lg:grid-cols-[1.08fr_1.02fr] items-center gap-8">
+            <div class="flex flex-col justify-center pl-8 sm:pl-12 lg:pl-14 xl:pl-20 pr-6 pt-28 lg:pt-32 pb-8">
+              <span class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-extrabold tracking-wide mb-4 bg-blue-50 text-[#1d63ed] border border-blue-200">
+                <span class="w-2 h-2 rounded-full bg-[#1d63ed]"></span>
+                INDEPENDENT AIRLINE BOOKING DESK • YOURESERVATION.ONLINE
+              </span>
+              <h1 class="leading-[1.08] tracking-tight mb-4 font-black">
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px] text-[#080c14]">Airline Ticket</span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px] text-[#1d63ed]">Booking &amp; Support</span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px] text-[#080c14]">With Upfront Fees</span>
+              </h1>
+              <p class="hero-fade-2 text-base sm:text-lg mb-7 leading-relaxed text-slate-700 font-semibold max-w-xl">
+                Operated by <strong>DONSON MARKETING TECHNOLOGY GROUP LIMITED</strong>—an independent third-party travel booking agency helping travelers arrange domestic and international flight tickets. Carrier fares, taxes, agency service fees ($22–$30/pax), and cancellation rules are disclosed before payment.
+              </p>
+
+              <div class="hero-fade-3 flex flex-wrap items-center gap-4">
+                <a aria-label="Call +1 (844) 305-8101" class="group inline-block w-full max-w-[330px] transition-transform duration-300 hover:-translate-y-0.5 active:scale-[0.98]" href="tel:+18443058101">
+                  <div class="relative overflow-hidden flex items-center justify-start gap-3 px-6 py-3.5 rounded-xl transition-all duration-300 group-hover:shadow-lg" style="background:#1d63ed;border:2px solid #e2e8f0">
+                    <span class="relative flex items-center justify-center w-9 h-9 flex-shrink-0 rounded-full bg-white/15">
+                      <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <span class="relative text-white tracking-tight text-xl font-black">+1 (844) 305-8101</span>
+                  </div>
+                </a>
+                <a href="#estimator" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm font-extrabold text-[#080c14] bg-white border border-slate-300 hover:border-[#1d63ed] hover:text-[#1d63ed] transition-colors shadow-sm">
+                  <span>See Fare &amp; Fee Breakdown</span>
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex items-center justify-center pr-12 pt-24 pb-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 max-w-[620px] w-full bg-white">
+                <img alt="Unbranded Passenger Aircraft Above Clouds" class="w-full h-[360px] object-cover" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+                <div class="absolute top-4 left-4 bg-[#080c14]/90 text-white px-3.5 py-1.5 rounded-full text-[11px] font-extrabold tracking-wider">
+                  DOMESTIC &amp; INTERNATIONAL FLIGHTS • TRANSPARENT FEES
+                </div>
+                <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl p-4 flex items-center justify-between gap-3 border border-slate-200 shadow-lg">
+                  <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#1d63ed]">DONSON MARKETING TECHNOLOGY GROUP LIMITED</span>
+                    <p class="text-sm font-extrabold text-[#080c14]">New Bookings • Changes • Cancellations • Refunds</p>
+                  </div>
+                  <a href="tel:+18443058101" class="px-4 py-2 rounded-lg text-xs font-black text-white shrink-0" style="background:#1d63ed">Call Desk</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Quick-Call Service Tiles -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 pt-4 pb-10">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            <a aria-label="Call for New Flight Bookings" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#1d63ed]" href="tel:+18443058101" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#1d63ed]/10 text-[#1d63ed] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" /></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#080c14]">New Bookings</span>
+            </a>
+            <a aria-label="Call for Flight Changes" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#1d63ed]" href="tel:+18443058101" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#1d63ed]/10 text-[#1d63ed] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10" /><polyline points="1 20 1 14 7 14" /><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" /></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#080c14]">Date Changes</span>
+            </a>
+            <a aria-label="Call for Flight Cancellations" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#1d63ed]" href="tel:+18443058101" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#1d63ed]/10 text-[#1d63ed] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><line x1="15" y1="9" x2="9" y2="15" /><line x1="9" y1="9" x2="15" y2="15" /></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#080c14]">Cancellations</span>
+            </a>
+            <a aria-label="Call for Flight Refunds" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#1d63ed]" href="tel:+18443058101" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#1d63ed]/10 text-[#1d63ed] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#080c14]">Refund Help</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- MOBILE HERO (< 550px) -->
+    <div class="block min-[550px]:hidden">
+      <section class="relative w-full bg-white pt-[52px] overflow-x-hidden">
+        <div class="w-full py-2 px-3 flex items-center justify-center" style="background:#080c14">
+          <p class="text-white text-[11px] tracking-wide text-center font-bold">Independent Travel Agency: DONSON MARKETING TECHNOLOGY GROUP LIMITED • Not an Airline</p>
+        </div>
+        <div class="relative w-full">
+          <img alt="Commercial Jet" class="w-full h-44 object-cover block" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+        </div>
+        <div class="w-full py-2.5 px-3 text-center" style="background:#080c14">
+          <p class="text-white text-[14px] tracking-wide font-extrabold">Flight Booking, Changes &amp; Refunds</p>
+        </div>
+        <div class="w-full px-3 py-3 bg-white">
+          <a aria-label="Call +1 (844) 305-8101" class="relative flex items-center justify-center gap-3 w-full rounded-xl py-3 px-5 text-white active:scale-[0.98] transition-transform overflow-hidden" href="tel:+18443058101" style="background:#1d63ed;border:2px solid #e2e8f0">
+            <span class="relative z-10 flex items-center justify-center flex-shrink-0 w-9 h-9">
+              <span class="hero-ring absolute inset-0"></span>
+              <span class="hero-ring hero-ring-2 absolute inset-0"></span>
+              <span class="absolute inset-0 rounded-full border-2 border-white"></span>
+              <svg aria-hidden="true" class="hero-phone relative z-10" fill="#ffffff" height="17" viewBox="0 0 24 24" width="17"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            </span>
+            <span class="relative z-10 tracking-tight leading-none truncate text-[16px] font-black text-white">Call +1 (844) 305-8101</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- TRUST HIGHLIGHTS -->
+    <section class="py-10 sm:py-12 bg-white w-full" id="features">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-10">
+          <div class="flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-slate-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#1d63ed]/10 text-[#1d63ed]">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#1d63ed]">Registered Agency</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#080c14]">DONSON MARKETING TECHNOLOGY GROUP LIMITED</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium">youreservation.online</p>
+          </div>
+          <div class="flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-slate-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#1d63ed]/10 text-[#1d63ed]">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#1d63ed]">Flight Routes</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#080c14]">Domestic &amp; Global</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Economy &amp; Business</p>
+          </div>
+          <div class="flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-slate-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#1d63ed]/10 text-[#1d63ed]">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4" /><circle cx="12" cy="12" r="10" /></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#1d63ed]">Itemized Pricing</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#080c14]">No Hidden Fees</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Base + Taxes + Fee First</p>
+          </div>
+          <div class="flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-slate-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#1d63ed]/10 text-[#1d63ed]">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" /></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#1d63ed]">3rd-Party Desk</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#080c14]">Independent Agency</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Not an airline carrier</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR FLIGHT ROUTES CAROUSEL -->
+    <section class="relative py-8 bg-white w-full overflow-hidden" id="routes">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-[#080c14] leading-tight tracking-tight">Sample Flight Corridors &amp; Upfront Fees</h2>
+          <p class="text-sm text-slate-600 font-medium mt-2">Illustrative airfare estimates — carrier fare + disclosed DONSON MARKETING TECHNOLOGY GROUP LIMITED agency fee shown clearly before payment</p>
+          <div class="w-14 h-1 bg-[#1d63ed] rounded-full mt-3 mx-auto"></div>
+        </div>
+
+        <div class="relative">
+          <button id="routesScrollLeft" aria-label="Scroll routes left" class="hidden sm:flex absolute left-0 top-1/3 -translate-y-1/2 -translate-x-2 z-20 w-10 h-10 rounded-full bg-white shadow-md border border-slate-200 items-center justify-center hover:border-[#1d63ed]">
+            <svg fill="none" height="18" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="18"><path d="m15 18-6-6 6-6" /></svg>
+          </button>
+          <button id="routesScrollRight" aria-label="Scroll routes right" class="hidden sm:flex absolute right-0 top-1/3 -translate-y-1/2 translate-x-2 z-20 w-10 h-10 rounded-full bg-white shadow-md border border-slate-200 items-center justify-center hover:border-[#1d63ed]">
+            <svg fill="none" height="18" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="18"><path d="m9 18 6-6-6-6" /></svg>
+          </button>
+
+          <div id="routesCarousel" class="flex gap-4 sm:gap-5 overflow-x-auto scroll-smooth pb-6 px-1 hide-scrollbar" style="scroll-snap-type:x mandatory">
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden rounded-2xl">
+                <img alt="New York to Boston Flight" class="w-full h-full object-cover group-hover:scale-105 transition-transform" loading="lazy" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#080c14] mb-1">NYC ↔ Boston, MA</h3>
+                <p class="text-xs text-slate-600 font-medium mb-3">~1h 25m • Nonstop Economy • +$22 Agency Fee</p>
+                <div class="mt-auto flex items-end justify-between pt-2 border-t border-slate-100">
+                  <div>
+                    <p class="text-[10px] uppercase text-slate-400 font-bold">est. carrier fare</p>
+                    <p class="text-xl font-black text-[#080c14]">$119<span class="text-xs font-semibold text-slate-500"> + $22 fee</span></p>
+                  </div>
+                  <a href="tel:+18443058101" class="bg-[#1d63ed] hover:bg-[#1552cc] text-white text-xs font-bold px-4 py-2 rounded-full">Call Quote</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden rounded-2xl">
+                <img alt="Chicago to Miami Flight" class="w-full h-full object-cover group-hover:scale-105 transition-transform" loading="lazy" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#080c14] mb-1">Chicago ↔ Miami, FL</h3>
+                <p class="text-xs text-slate-600 font-medium mb-3">~3h 05m • Main Cabin • +$22 Agency Fee</p>
+                <div class="mt-auto flex items-end justify-between pt-2 border-t border-slate-100">
+                  <div>
+                    <p class="text-[10px] uppercase text-slate-400 font-bold">est. carrier fare</p>
+                    <p class="text-xl font-black text-[#080c14]">$178<span class="text-xs font-semibold text-slate-500"> + $22 fee</span></p>
+                  </div>
+                  <a href="tel:+18443058101" class="bg-[#1d63ed] hover:bg-[#1552cc] text-white text-xs font-bold px-4 py-2 rounded-full">Call Quote</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden rounded-2xl">
+                <img alt="Dallas to Las Vegas Flight" class="w-full h-full object-cover group-hover:scale-105 transition-transform" loading="lazy" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#080c14] mb-1">Dallas ↔ Las Vegas, NV</h3>
+                <p class="text-xs text-slate-600 font-medium mb-3">~2h 50m • Nonstop Domestic • +$25 Agency Fee</p>
+                <div class="mt-auto flex items-end justify-between pt-2 border-t border-slate-100">
+                  <div>
+                    <p class="text-[10px] uppercase text-slate-400 font-bold">est. carrier fare</p>
+                    <p class="text-xl font-black text-[#080c14]">$139<span class="text-xs font-semibold text-slate-500"> + $25 fee</span></p>
+                  </div>
+                  <a href="tel:+18443058101" class="bg-[#1d63ed] hover:bg-[#1552cc] text-white text-xs font-bold px-4 py-2 rounded-full">Call Quote</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden rounded-2xl">
+                <img alt="New York to London Flight" class="w-full h-full object-cover group-hover:scale-105 transition-transform" loading="lazy" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#080c14] mb-1">New York ↔ London, UK</h3>
+                <p class="text-xs text-slate-600 font-medium mb-3">~7h 10m • Transatlantic • +$30 Agency Fee</p>
+                <div class="mt-auto flex items-end justify-between pt-2 border-t border-slate-100">
+                  <div>
+                    <p class="text-[10px] uppercase text-slate-400 font-bold">est. carrier fare</p>
+                    <p class="text-xl font-black text-[#080c14]">$465<span class="text-xs font-semibold text-slate-500"> + $30 fee</span></p>
+                  </div>
+                  <a href="tel:+18443058101" class="bg-[#1d63ed] hover:bg-[#1552cc] text-white text-xs font-bold px-4 py-2 rounded-full">Call Quote</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden rounded-2xl">
+                <img alt="Los Angeles to Tokyo Flight" class="w-full h-full object-cover group-hover:scale-105 transition-transform" loading="lazy" src="assets/images/hero-flight.jpg" onerror="this.onerror=null;this.src='assets/images/service-flight.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#080c14] mb-1">Los Angeles ↔ Tokyo, JP</h3>
+                <p class="text-xs text-slate-600 font-medium mb-3">~11h 45m • International • +$30 Agency Fee</p>
+                <div class="mt-auto flex items-end justify-between pt-2 border-t border-slate-100">
+                  <div>
+                    <p class="text-[10px] uppercase text-slate-400 font-bold">est. carrier fare</p>
+                    <p class="text-xl font-black text-[#080c14]">$640<span class="text-xs font-semibold text-slate-500"> + $30 fee</span></p>
+                  </div>
+                  <a href="tel:+18443058101" class="bg-[#1d63ed] hover:bg-[#1552cc] text-white text-xs font-bold px-4 py-2 rounded-full">Call Quote</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRE-PAYMENT FLIGHT COST & SERVICE FEE BREAKDOWN ESTIMATOR -->
+    <section class="w-full bg-[#f4f7fc] py-12 px-4 sm:px-8 lg:px-12 border-y border-slate-200" id="estimator">
+      <div class="max-w-5xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-8 items-center">
+        <div>
+          <span class="inline-block text-[11px] uppercase tracking-wider px-3 py-1 rounded-full mb-2 font-extrabold text-[#1d63ed] bg-[#1d63ed]/10">Pre-Payment Price Clarity</span>
+          <h2 class="text-2xl sm:text-3xl font-black mb-2 text-[#080c14]">Flight Fare &amp; Agency Fee Breakdown</h2>
+          <p class="text-sm font-medium text-slate-600 mb-6">Preview how DONSON MARKETING TECHNOLOGY GROUP LIMITED separates the airline base fare, taxes, and agency service fee before payment authorization.</p>
+
+          <div class="space-y-5">
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">1. Cabin / Route Tier</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-cabin="Domestic Economy" data-rate="185" data-fee="22" class="flt-cabin-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#1d63ed;border-color:#1d63ed;color:#ffffff">Domestic Economy ($185 + $22 fee)</button>
+                <button type="button" data-cabin="Domestic Business" data-rate="390" data-fee="25" class="flt-cabin-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#CBD5E1;color:#080c14">Domestic Business ($390 + $25 fee)</button>
+                <button type="button" data-cabin="International Economy" data-rate="520" data-fee="30" class="flt-cabin-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#CBD5E1;color:#080c14">International ($520 + $30 fee)</button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">2. Trip Type</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-legs="1" data-triptext="One-Way" class="flt-trip-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#1d63ed;border-color:#1d63ed;color:#ffffff">One-Way</button>
+                <button type="button" data-legs="2" data-triptext="Round-Trip" class="flt-trip-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#CBD5E1;color:#080c14">Round-Trip</button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">3. Passengers &amp; Flexibility</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-pax="1" class="flt-pax-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#1d63ed;border-color:#1d63ed;color:#ffffff">1 Passenger</button>
+                <button type="button" data-pax="2" class="flt-pax-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#CBD5E1;color:#080c14">2 Passengers</button>
+                <button type="button" data-pax="3" class="flt-pax-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#CBD5E1;color:#080c14">3 Passengers</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 sm:p-7 text-white" style="background:#080c14">
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold tracking-wider mb-3 bg-[#1d63ed] text-white" id="estBadge">DOMESTIC ECONOMY • ONE-WAY • 1 PAX</span>
+          <div class="mb-2">
+            <span class="text-4xl font-black text-white" id="estTotal">$227.35</span>
+            <p class="text-xs text-blue-200 font-semibold mt-1">Estimated Total Billed by DONSON MARKETING TECHNOLOGY GROUP LIMITED</p>
+          </div>
+          <div class="border-y border-white/15 py-3 my-4 space-y-2 text-xs">
+            <div class="flex justify-between"><span class="text-slate-300">Airline Base Fare (Supplier Rate)</span><strong id="estBase">$185.00</strong></div>
+            <div class="flex justify-between"><span class="text-slate-300">Est. Gov. Taxes &amp; Airport Fees (~11%)</span><strong id="estTax">$20.35</strong></div>
+            <div class="flex justify-between text-blue-300"><span>DONSON MARKETING TECHNOLOGY GROUP LIMITED Agency Fee</span><strong id="estFee">$22.00</strong></div>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed mb-5" id="estNote">
+            Restricted fares are typically non-refundable after ticketing; carrier penalties/fare differences apply for changes. Agency booking fee ($22.00) is non-refundable once ticketed.
+          </p>
+          <a href="tel:+18443058101" class="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl font-black text-sm text-white bg-[#1d63ed] hover:bg-[#1552cc] transition-colors">
+            <span>Call for Exact Fare: +1 (844) 305-8101</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 STEPS + POLICY TRANSPARENCY -->
+    <section class="w-full bg-white px-4 sm:px-8 lg:px-12 py-12" id="how-it-works">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-8">
+          <span class="inline-block text-[11px] uppercase tracking-widest px-3 py-1 rounded-full mb-2 font-extrabold text-[#1d63ed] bg-[#1d63ed]/10">Third-Party Booking Flow</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-[#080c14]">How Flight Booking Works With DONSON MARKETING TECHNOLOGY GROUP LIMITED</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="rounded-2xl p-5 bg-[#f4f7fc] border border-slate-200">
+            <span class="w-8 h-8 rounded-full inline-flex items-center justify-center text-white font-black text-sm bg-[#1d63ed] mb-3">1</span>
+            <h3 class="text-base font-extrabold mb-1.5 text-[#080c14]">Compare Options With Our Desk</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Call +1 (844) 305-8101 to compare schedules across airlines via our authorized third-party air distribution suppliers.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-[#f4f7fc] border border-slate-200">
+            <span class="w-8 h-8 rounded-full inline-flex items-center justify-center text-white font-black text-sm bg-[#1d63ed] mb-3">2</span>
+            <h3 class="text-base font-extrabold mb-1.5 text-[#080c14]">Approve Total + Agency Fee</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Review base fare, government taxes, our agency fee ($22–$30/pax), baggage rules, and cancellation terms before paying.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-[#f4f7fc] border border-slate-200">
+            <span class="w-8 h-8 rounded-full inline-flex items-center justify-center text-white font-black text-sm bg-[#1d63ed] mb-3">3</span>
+            <h3 class="text-base font-extrabold mb-1.5 text-[#080c14]">Receive PNR &amp; e-Ticket</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">After authorization, DONSON MARKETING TECHNOLOGY GROUP LIMITED issues your ticket via third-party suppliers and emails your airline PNR &amp; receipt.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section class="w-full bg-[#f4f7fc] px-4 sm:px-8 lg:px-12 py-12 border-t border-slate-200" id="faqs">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl font-black text-[#080c14]">Flight Booking Transparency FAQs</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto bg-[#1d63ed]"></div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <div class="faq-card rounded-xl overflow-hidden bg-white border border-slate-300">
+            <button aria-controls="faq-answer-1" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black bg-[#1d63ed]">01</span>
+              <span class="flex-1 text-sm font-black text-[#080c14]">Am I purchasing directly from an airline website?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-slate-100 text-[#1d63ed]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6" /></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-1">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-slate-600">No. https://youreservation.online/ is operated by DONSON MARKETING TECHNOLOGY GROUP LIMITED, an independent third-party travel booking agency. We are not an airline or carrier and are not affiliated with any specific airline.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card rounded-xl overflow-hidden bg-white border border-slate-300">
+            <button aria-controls="faq-answer-2" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black bg-[#1d63ed]">02</span>
+              <span class="flex-1 text-sm font-black text-[#080c14]">Are agency fees and taxes shown before payment?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-slate-100 text-[#1d63ed]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6" /></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-2">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-slate-600">Yes. Carrier base fare, government taxes, and DONSON MARKETING TECHNOLOGY GROUP LIMITED's agency service fee ($22–$30 per passenger) plus cancellation rules are always disclosed before your card is authorized.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card rounded-xl overflow-hidden bg-white border border-slate-300">
+            <button aria-controls="faq-answer-3" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black bg-[#1d63ed]">03</span>
+              <span class="flex-1 text-sm font-black text-[#080c14]">How do flight cancellations and refunds work?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-slate-100 text-[#1d63ed]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6" /></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-3">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-slate-600">Refundability depends on the airline fare class selected (Refundable vs. Restricted). Agency booking service fees are non-refundable once a ticket is issued. See our <a href="refund-cancellation-policy.html" class="underline text-[#1d63ed] font-bold">Refund &amp; Cancellation Policy</a>.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MASTER FOOTER -->
+  <footer class="w-full bg-[#080c14] text-white mt-auto pt-12 pb-10" id="footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 mb-8">
+        <div class="lg:col-span-4 space-y-3">
+          <a aria-label="youreservation.online Home" class="inline-block bg-white px-3 py-1.5 rounded-xl" href="index.html">
+            <img alt="Youreservation — DONSON MARKETING TECHNOLOGY GROUP LIMITED" src="assets/images/youreservation-logo.jpg" style="height:38px;width:auto" />
+          </a>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            <strong class="text-white">DONSON MARKETING TECHNOLOGY GROUP LIMITED</strong> • <strong>https://youreservation.online/</strong><br />
+            Independent Third-Party Travel Agency (Flights, Train Tickets &amp; Car Rentals).<br />
+            Address: <span class="text-slate-200">ROOM 2 9/F 118 WAI YIP STREET, Kwun Tong, Kowloon, Hong Kong</span>
+          </p>
+          <div class="space-y-1.5 text-sm font-bold">
+            <div><a class="text-blue-300 hover:underline" href="mailto:support@youreservation.online">support@youreservation.online</a></div>
+            <div><a class="text-white hover:text-blue-300" href="tel:+18443058101">+1 (844) 305-8101</a></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="text-xs font-black uppercase tracking-wider text-blue-300 mb-3">Landing Pages</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li><a class="hover:text-white" href="index.html">All-in-One Home</a></li>
+            <li><a class="hover:text-white" href="flights.html">Flights Desk</a></li>
+            <li><a class="hover:text-white" href="trains.html">Trains Desk</a></li>
+            <li><a class="hover:text-white" href="about.html">About Us</a></li>
+            <li><a class="hover:text-white" href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-black uppercase tracking-wider text-blue-300 mb-3">Legal &amp; Policies</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li><a class="hover:text-white" href="terms-of-service.html">Terms &amp; Conditions</a></li>
+            <li><a class="hover:text-white" href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a class="hover:text-white" href="disclaimer.html">Agency Disclaimer</a></li>
+            <li><a class="hover:text-white" href="how-booking-works.html">How Booking Works</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-black uppercase tracking-wider text-blue-300 mb-3">Pricing &amp; Ticketing</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li><a class="hover:text-white" href="pricing-payment-policy.html">Pricing &amp; Payment Policy</a></li>
+            <li><a class="hover:text-white" href="refund-cancellation-policy.html">Refund &amp; Cancellation Policy</a></li>
+            <li><a class="hover:text-white" href="booking-confirmation-policy.html">Booking &amp; Confirmation Policy</a></li>
+            <li><a class="hover:text-white cursor-pointer" data-policy="fees" href="#">Fee Summary (Quick View)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rounded-xl p-4 mb-6 bg-white/5 border border-blue-400/30 text-xs leading-relaxed text-slate-300">
+        <strong class="text-blue-300">Independent Third-Party Agency Disclaimer:</strong> <strong>https://youreservation.online/</strong> is owned and operated by <strong>DONSON MARKETING TECHNOLOGY GROUP LIMITED</strong>, an independent third-party travel booking agency. DONSON MARKETING TECHNOLOGY GROUP LIMITED is <strong>not</strong> affiliated with, owned by, sponsored by, or endorsed by any airline, railway operator, or car rental company.
+      </div>
+
+      <div class="border-t border-white/10 pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© 2026 DONSON MARKETING TECHNOLOGY GROUP LIMITED (https://youreservation.online/). All rights reserved.</p>
+        <p>Support: <a class="text-blue-300 font-bold" href="tel:+18443058101">+1 (844) 305-8101</a> • <a class="text-blue-300" href="mailto:support@youreservation.online">support@youreservation.online</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BAR (< 550px) -->
+  <a href="tel:+18443058101" class="min-[550px]:hidden fixed bottom-0 left-0 right-0 w-full z-[220] flex items-center justify-center gap-2.5 py-4 px-5 text-white font-black text-base shadow-xl" style="background:#1d63ed">
+    <span>Call +1 (844) 305-8101</span>
+  </a>
+
+  <!-- QUICK POLICY MODAL -->
+  <div aria-labelledby="modalPolicyTitle" aria-modal="true" class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-sm" id="policyModal" role="dialog">
+    <div class="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-slate-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
+        <div>
+          <h3 class="text-lg font-black text-[#1d63ed]" id="modalPolicyTitle">Policy Information</h3>
+          <p class="text-xs font-bold text-slate-600">DONSON MARKETING TECHNOLOGY GROUP LIMITED • youreservation.online</p>
+        </div>
+        <button aria-label="Close dialog" class="w-9 h-9 rounded-full bg-slate-200 hover:bg-slate-300 flex items-center justify-center text-slate-700 font-bold" id="closePolicyModal">✕</button>
+      </div>
+      <div class="p-6 text-sm leading-relaxed text-slate-700 policy-content" id="modalPolicyContent"></div>
+    </div>
+  </div>
+
+  <script>
+    const QUICK_POLICIES = {
+      fees: {
+        title: "Agency Service Fee Summary",
+        html: `<div class="callout-box"><p><strong>DONSON MARKETING TECHNOLOGY GROUP LIMITED</strong> discloses all supplier fares, mandatory taxes, and agency service fees upfront prior to payment authorization.</p></div>
+        <ul><li><strong>Domestic Flight Bookings:</strong> $22–$25 per passenger</li><li><strong>International Flights:</strong> $30 per passenger</li><li><strong>Post-Ticketing Changes/Cancels:</strong> $25–$35 per passenger plus carrier fare differences or penalties</li></ul>
+        <p>Full details are published on our <a href="pricing-payment-policy.html" class="underline font-bold text-[#1d63ed]">Pricing &amp; Payment Policy</a> page.</p>`
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const routesCarousel = document.getElementById('routesCarousel');
+      document.getElementById('routesScrollLeft')?.addEventListener('click', () => routesCarousel?.scrollBy({ left: -300, behavior: 'smooth' }));
+      document.getElementById('routesScrollRight')?.addEventListener('click', () => routesCarousel?.scrollBy({ left: 300, behavior: 'smooth' }));
+
+      let cabinRate = 185, cabinFee = 22, cabinLabel = 'Domestic Economy', legs = 1, tripLabel = 'One-Way', pax = 1;
+      const estBadge = document.getElementById('estBadge');
+      const estTotal = document.getElementById('estTotal');
+      const estBase = document.getElementById('estBase');
+      const estTax = document.getElementById('estTax');
+      const estFee = document.getElementById('estFee');
+      const estNote = document.getElementById('estNote');
+
+      function setGroupActive(btns, active) {
+        btns.forEach((b) => {
+          const isOn = b === active;
+          b.style.background = isOn ? '#1d63ed' : '#ffffff';
+          b.style.borderColor = isOn ? '#1d63ed' : '#CBD5E1';
+          b.style.color = isOn ? '#ffffff' : '#080c14';
+        });
+      }
+
+      function updateEstimator() {
+        const base = cabinRate * legs * pax;
+        const tax = Math.round(base * 0.11 * 100) / 100;
+        const fee = cabinFee * pax;
+        const total = base + tax + fee;
+        if (estBadge) estBadge.textContent = `${cabinLabel.toUpperCase()} • ${tripLabel.toUpperCase()} • ${pax} PAX`;
+        if (estBase) estBase.textContent = `$${base.toFixed(2)}`;
+        if (estTax) estTax.textContent = `$${tax.toFixed(2)}`;
+        if (estFee) estFee.textContent = `$${fee.toFixed(2)}`;
+        if (estTotal) estTotal.textContent = `$${total.toFixed(2)}`;
+        if (estNote) estNote.textContent = `Restricted fares are typically non-refundable after ticketing; carrier penalties/fare differences apply for changes. Agency booking fee ($${fee.toFixed(2)}) is non-refundable once ticketed.`;
+      }
+
+      const cabinBtns = document.querySelectorAll('.flt-cabin-btn');
+      cabinBtns.forEach((btn) => btn.addEventListener('click', () => {
+        cabinRate = parseInt(btn.dataset.rate || '185', 10);
+        cabinFee = parseInt(btn.dataset.fee || '22', 10);
+        cabinLabel = btn.dataset.cabin || 'Domestic Economy';
+        setGroupActive(cabinBtns, btn);
+        updateEstimator();
+      }));
+
+      const tripBtns = document.querySelectorAll('.flt-trip-btn');
+      tripBtns.forEach((btn) => btn.addEventListener('click', () => {
+        legs = parseInt(btn.dataset.legs || '1', 10);
+        tripLabel = btn.dataset.triptext || 'One-Way';
+        setGroupActive(tripBtns, btn);
+        updateEstimator();
+      }));
+
+      const paxBtns = document.querySelectorAll('.flt-pax-btn');
+      paxBtns.forEach((btn) => btn.addEventListener('click', () => {
+        pax = parseInt(btn.dataset.pax || '1', 10);
+        setGroupActive(paxBtns, btn);
+        updateEstimator();
+      }));
+
+      document.querySelectorAll('button[aria-controls^="faq-answer-"]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const el = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!el) return;
+          const open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          el.classList.toggle('max-h-0', open);
+          el.classList.toggle('opacity-0', open);
+          el.classList.toggle('max-h-[400px]', !open);
+          el.classList.toggle('opacity-100', !open);
+          btn.querySelector('.faq-chevron')?.classList.toggle('open', !open);
+        });
+      });
+
+      const modal = document.getElementById('policyModal');
+      document.querySelectorAll('[data-policy]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          const data = QUICK_POLICIES[el.dataset.policy];
+          if (!data || !modal) return;
+          document.getElementById('modalPolicyTitle').textContent = data.title;
+          document.getElementById('modalPolicyContent').innerHTML = data.html;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      });
+      document.getElementById('closePolicyModal')?.addEventListener('click', () => {
+        modal?.classList.add('hidden');
+        modal?.classList.remove('flex');
+      });
+    });
+  </script>
+</body>
+</html>
